@@ -15,17 +15,26 @@ $ pip install chromedriver
     * Make sure you download the version that matches your Chrome Browser's version
     * You will need to know the path where your chromedriver is in a future step
 
+## Install Selenium
+
+3. In the same Terminal, run the following command to install `selenium`:
+
+```bash
+$ pip install selenium
+```
+
+4. Add `selenium` to your `requirements.txt` file
 
 ## File Structure
 
-3. Create a folder called `challenges` by right-clicking on the Project folder and selecting `New` > `Python Package`.
+5. Create a folder called `challenges` by right-clicking on the Project folder and selecting `New` > `Python Package`.
     * If the name of your repo is `python-autobots`, then the `python-autobots` folder is the Project folder. 
     * Anything within this folder (aka context) is considered to be at the **"Workspace Root"**.
-4. Create a `conftest.py` file under your Workspace Root.
+6. Create a `conftest.py` file under your Workspace Root.
 
 ## Create an Instance of WebDriver to Drive our Automation
 
-5. Within `conftest.py`, we'll make a **pytest fixture** called `driver`. Fixtures are how you can handle setups and teardowns for your tests.
+7. Within `conftest.py`, we'll make a **pytest fixture** called `driver`. Fixtures are how you can handle setups and teardowns for your tests.
 
 ```python
 import pytest
@@ -42,12 +51,12 @@ def driver():
 
 ```
 
-6. Replace `'path-to-chromedriver'` with the relative path to where your chromedriver is from **Step 2**
+8. Replace `'path-to-chromedriver'` with the relative path to where your chromedriver is from **Step 2**
 
 ## Write the First Test
 
-7. Now create the test file under the `challenges` folder. Call it `test_challenge1.py`
-8. In this test file, we'll create our first test function! Let’s call this `test_go_to_google` and use Selenium WebDriver to navigate to google.com and check that we got there successfully.
+9. Now create the test file under the `challenges` folder. Call it `test_challenge1.py`
+10. In this test file, we'll create our first test function! Let’s call this `test_go_to_google` and use Selenium WebDriver to navigate to google.com and check that we got there successfully.
 
 ```python
 def test_go_to_google(driver):
@@ -55,7 +64,7 @@ def test_go_to_google(driver):
     assert ‘Google’ in driver.title
 ```
 
-9. Run the test and by clicking the green `Play` button next the to the name of the test.
+11. Run the test and by clicking the green `Play` button next the to the name of the test.
     * If a browser opens and navigates to Google, you’re done!
     * If you see errors, you probably need to update your file path in **Step 5**
 

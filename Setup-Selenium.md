@@ -66,7 +66,7 @@ def test_go_to_google(driver):
 
 11. Run the test and by clicking the green `Play` button next the to the name of the test.
     * If a browser opens and navigates to Google, you’re done!
-    * If you see errors, you probably need to update your file path in **Step 5**
+    * If you see errors, you probably need to update your file path in **Step 5** or you have a version mismatch.
 
 ## Things to Note
 

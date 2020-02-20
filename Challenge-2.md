@@ -6,7 +6,7 @@ Create `test_challenge2.py` and write a test that does the following:
 2. Search for "exotics"
 3. Assert "PORSCHE" is in the list of cars on the Results Page
 
-This challenge introduces you to our Application Under Test (AUT) which is https://copart.com, but you will be using a lot of the same pieces from [Challenge 1](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-1:-First-Test-and-Assert).
+This challenge introduces you to our Application Under Test (AUT) which is https://copart.com, but you will be using a lot of the same pieces from [Challenge 1](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-1).
 
 The biggest difference is that you will need to "wait" for certain things to happen. For example, when you search "exotics", the next page has to load. The tricky thing is that even though the web page triggers different loading behaviors and claims to be loaded, that doesn't mean everything is fully rendered and visible to the user.
 

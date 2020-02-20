@@ -4,4 +4,5 @@
 
 ## Challenges
 
+* [Challenge 1](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-1:-First-Test-and-Assert)
 * [Challenge 7](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-7:-Lists)

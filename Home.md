@@ -4,4 +4,4 @@
 
 ## Challenges
 
-* [Challenge 7]
+* [Challenge 7](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-7:-Lists)

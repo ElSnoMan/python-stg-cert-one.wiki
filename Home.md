@@ -6,4 +6,4 @@
 
 * [Challenge 1](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-1)
 * [Challenge 2](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-2)
-* [Challenge 7](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-7:-Lists)
+* [Challenge 7](https://github.com/ElSnoMan/python-stg-cert-one/wiki/Challenge-7)
